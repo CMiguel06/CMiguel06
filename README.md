@@ -1,6 +1,6 @@
 Hi, I'm Caio Camacho — a Computer Science and Engineering student at Universidade Aberta, based in Madeira, Portugal.
 
-I am currently in the second year of my degree, developing a strong academic foundation in software engineering, artificial intelligence, databases, data analysis, automation, cybersecurity, and backend development.
+I am currently in the third year of my degree, developing a strong academic foundation in software engineering, artificial intelligence, databases, data analysis, automation, cybersecurity, and backend development.
 
 Alongside my studies, I work at Câmara Municipal do Funchal, which has strengthened my sense of responsibility, organization, analytical thinking, and ability to understand real-world administrative and operational processes. This background gives me a practical perspective on how technology can improve public services, decision-making, automation, and institutional efficiency.
 
